@@ -25,7 +25,21 @@ Antigravity 用 `go-keyring` 把插件授权存在系统凭据库里：
 - 只动 `antigravity.plugins` 下的条目。Antigravity 自己的 Google 登录不在这里，不会被碰。
 - 不打印任何授权内容。
 
-## 安装
+## 让 AI 帮你装（推荐）
+
+把下面这段发给 Antigravity、Claude Code 或其他能运行命令的 AI 助手：
+
+```text
+克隆 https://github.com/amasun/agy-plugin-auth-sync ，先读 SKILL.md，然后按里面的步骤：运行 status 检查我的 Antigravity 插件授权情况，告诉我结果；我确认后再运行 install 安装自动同步。不要打印任何授权内容，钥匙串弹窗由我自己处理。
+```
+
+插件又显示未授权时，可以这样问：
+
+```text
+按 agy-plugin-auth-sync 的 SKILL.md 诊断一下：为什么我切换 Antigravity 账号后插件显示未授权？先看 status 和日志再下结论。
+```
+
+## 手动安装
 
 ```bash
 git clone https://github.com/amasun/agy-plugin-auth-sync.git
