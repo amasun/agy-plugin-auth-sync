@@ -97,3 +97,7 @@ cmdkey /list | Select-String antigravity.plugins
 ```bash
 python3 scripts/agy_plugin_auth_sync.py uninstall
 ```
+
+## 许可
+
+MIT，见 [LICENSE](LICENSE)。本项目与 Google 无关，使用风险自负。
